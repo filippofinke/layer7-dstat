@@ -1,3 +1,5 @@
+
+
 <h1 align="center">Welcome to layer7-dstat 👋</h1>
 
 > A simple layer7 dstat on the web
@@ -20,6 +22,8 @@ npm install
 ```sh
 npm run start
 ```
+
+Open http://localhost:8080 in your browser.
 
 ## Author
 
